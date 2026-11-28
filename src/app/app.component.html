@@ -1,8 +1,9 @@
 <header class="container-fluid">
     <div class="cont p-2">
-        <a routerLink="/inicio" class="logo navbar-brand ms-3" data-bs-toggle="tooltip" data-bs-title="Razas de Gatos">
+        <a routerLink="/inicio" class="logo navbar-brand ms-3 d-flex">
             <img src="assets/icons/Gato_Logo.png" alt="Facebook" height="100"
-                width="100">
+                width="100" data-bs-toggle="tooltip" data-bs-title="Razas de Gatos">
+            <h2 class="ms-1 align-self-center text-white">Razas de gatos</h2>
         </a>
     
         <div class="buscar input-group me-2">
@@ -26,5 +27,5 @@
 
 <footer class=" container-fluid bgGrey p-4 mt-2">
     <img src="assets/icons/Huella_Gato.png" alt="Gato" width="100" height="100">
-   <h3 class=" align-self-center">Razas de Gatos, {{date | date: 'yyyy'}}</h3>
+   <h3 class=" align-self-center">Razas de Gatos, &copy; JYM Programs, {{date | date: 'yyyy'}}</h3>
 </footer>
